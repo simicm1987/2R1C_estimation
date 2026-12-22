@@ -55,6 +55,7 @@ void setup()
   {
    z_pom_1[i] = -(imag[i]*w[i]*w[i] - real[i]*p_interpolation*w[i])/(imag[i]*p_interpolation + real[i]*w[i]);
    K[i]=(real[i]*w[i]+imag[i]*p_interpolation)/(w[i]);
+   Re_est[i] = z_pom_1[i]*K[i]/p_interpolation;
    Ri_est[i] = K[i]* Re_est[i]/(Re_est[i]-K[i]);
    Cm_est[i] = (Re_est[i] - K[i])/(z_pom_1[i]*K[i]*Re_est[i]);
    Cm_est[i] = (z_pom_1[i] - p_interpolation)/(z_pom_1[i]*z_pom_1[i]*K[i]);
@@ -84,7 +85,7 @@ void setup()
   Serial.println(" nF");
 
   Serial.print("Fc_alg2= ");
-  Serial.println(p_interpolation/(2.0*PI),3);
+  Serial.println(p_interpolation/(2.0*22.0/7.0),3);
 }
 
 
