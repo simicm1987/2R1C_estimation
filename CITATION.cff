@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "2R-1C Model Parameter Estimation (NIPE and QINIPE)"
+type: software
+license: MIT
+repository-code: "https://github.com/simicm1987/2R1C_estimation"
+authors:
+  - {family-names: "Simić", given-names: "Mitar"}
+  - {family-names: "Babić", given-names: "Zdenka"}
+  - {family-names: "Risojević", given-names: "Vladimir"}
+  - {family-names: "Stojanović", given-names: "Goran M."}
+preferred-citation:
+  type: article
+  title: "Non-iterative parameter estimation of the 2R-1C model suitable for low-cost embedded hardware"
+  authors:
+    - {family-names: "Simić", given-names: "Mitar"}
+    - {family-names: "Babić", given-names: "Zdenka"}
+    - {family-names: "Risojević", given-names: "Vladimir"}
+    - {family-names: "Stojanović", given-names: "Goran M."}
+  journal: "Frontiers of Information Technology & Electronic Engineering"
+  year: 2020
+  volume: 21
+  issue: 3
+  start: "476"
+  end: "490"
+  doi: "10.1631/FITEE.1900112"
+references:
+  - type: article
+    title: "A Novel Non-Iterative Method for Real-Time Parameter Estimation of the Fricke-Morse Model"
+    authors:
+      - {family-names: "Simić", given-names: "Mitar"}
+      - {family-names: "Babić", given-names: "Zdenka"}
+      - {family-names: "Risojević", given-names: "Vladimir"}
+      - {family-names: "Stojanović", given-names: "Goran M."}
+    journal: "Advances in Electrical and Computer Engineering"
+    year: 2016
+    volume: 16
+    issue: 4
+    start: "57"
+    end: "62"
+    doi: "10.4316/AECE.2016.04009"
